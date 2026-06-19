@@ -1,0 +1,4 @@
+Player name: k
+Moves:160
+Time spent: 5:17
+Level: Difficult
